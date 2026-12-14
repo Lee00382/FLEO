@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "FLEO",
+    "slug": "fleo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon-dev.png",
+    "scheme": "fleo",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "icon": "./assets/images/icon-dev.png"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon-dev.png",
+        "backgroundColor": "#253454"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.fleo.portfolio"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/icon-dev.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/icon-dev.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#253454"
+        }
+      ],
+      "expo-sqlite",
+      "./plugins/with-gradle-jdk"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

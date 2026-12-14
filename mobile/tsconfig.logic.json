@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "strict": true,
+    "skipLibCheck": true,
+    "types": [],
+    "rootDir": "src/domain",
+    "outDir": ".test-build"
+  },
+  "include": [
+    "src/domain/models.ts",
+    "src/domain/money.ts",
+    "src/domain/decisions.ts"
+  ]
+}
